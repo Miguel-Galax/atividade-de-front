@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    JavaScript
+function verificarNumero() {
+let numero = Number(prompt("Digite um número:"));
+
+if (numero > 0) {
+alert("Número positivo");
+} else {
+alert("Número negativo ou zero");
+}
+}
+
+    function verificarNota() {
+  let nota = Number(prompt("Digite sua nota:"));
+
+  if (nota >= 7) {
+    alert("Aprovado");
+  } else {
+    alert("Reprovado");
+  }
+}
+
+verificarNota();
+
+function verificarUsuario() {
+  let usuario = prompt("Digite o usuário:");
+
+  if (usuario === "admin") {
+    alert("Bem-vindo");
+  } else {
+    alert("Usuário inválido");
+  }
+}
+
+verificarUsuario();
+
+function verificarParOuImpar() {
+  let numero = Number(prompt("Digite um número:"));
+
+  if (numero % 2 === 0) {
+    alert("Número par");
+  } else {
+    alert("Número ímpar");
+  }
+}
+
+verificarParOuImpar();
+
+</script>
+</body>
+</html>
